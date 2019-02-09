@@ -68,6 +68,49 @@ Instance members and Static members
 ### Class
 - Omitting a base class specification is the same as deriving from type object
 - A class inherits the members of its base class
+- A class implicitly contains **all members of its base class, except for the instance and static constructors, and the destructors** of the base class
+- A derived class can add new members to those it inherits and override  inherited member(s), **but it cannot remove the definition of an inherited member**
+- An **implicit conversion exists from a class type to any of its base class types**. Therefore, a variable of a class type can reference an instance of that class or an instance of any derived class
+
+### Field
+A field is associated with a class or an instance
+Types - **Static field, Instance field, Read only Fields, Constants**
+
+### Static field
+- define with static keyword
+- There is only ever one copy no matter how many instance are created
+
+### Instance field
+- Every instance has its own copy of the field
+
+### Readonly
+- Assignment can happed as part of declaration / constructor
+
+### Method
+- Static method and Instance method
+- Static method - referenced via class. **It can access only static members**
+- Instance method - referenced via instance. **it can access both static and instance methods**
+
+
+### Consts
+- Constants are **inlined** during compilation
+- **Better to use Readonly instead of consts to avoid inlining**
+
+### Parameters
+- **Types:Value Parameter, Reference Parameter, Output Parameter and  Parameter Array**
+- Value Parameter: value gets copied
+- Reference Prameter: address gets passed(declared with ref)
+- Output parameter: used for outputs(declared  with out)
+- Parameter Array: 
+-- accepts variable number of arguments
+-- declared with param
+-- must be the last parameter
+
+
+
+
+
+
 
 
 

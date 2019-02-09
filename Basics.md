@@ -179,6 +179,27 @@ Types - **Static field, Instance field, Read only Fields, Constants**
 - Interfaces can refer to any of its implementation
 
 ### Enums
+-  a distinct value type with a set of named constants
+- Each enum type has a corresponding **integral type** called the underlying type
+
+### Delegates
+- represents a reference to a method(any method) **with a particular parameter list and return type**
+- they are type safe
+- it can refer ** static or a instance method**
+-- delegate that references a instance method ** also references its class **
+--  **elegates can also be created using anonymous functions, which are "inline methods" that are created on the fly. Anonymous functions can see the local variables of the surrounding methods**
+
+```
+(double x) => 20 * 20
+```
+- **delegate doesn't care about the class of the method it refers**
+
+### Attributes
+- Enables declarative information to be attached to members and accessed at runtime
+- derived from **System.Attribute**
+
+
+
 
 
 

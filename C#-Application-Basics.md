@@ -14,7 +14,7 @@
 - Types loaded into one app domeain are distinct from the same type loaded into another domain
 - type instances are not directly shared between domains
 - **every app domain has its own copy of static members**
-- ** static constructor runs one per app domain**
+- **static constructor runs one per app domain**
 
 ### App Termination
 - happens after executing the last statement of entry point.

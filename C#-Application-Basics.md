@@ -18,5 +18,5 @@
 
 ### App Termination
 - happens after executing the last statement of entry point.
-- before termination, destructors for all of its objects that have not yet beed garbage collected are called unless they are supressed
+- before termination, **destructors for all of its objects that have not yet beed garbage collected are called unless they are supressed**
 

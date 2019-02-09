@@ -125,9 +125,25 @@ Types - **Static field, Instance field, Read only Fields, Constants**
 - can be overloaded
 - **ctors are not inherited**
 - **If no instance constructor is supplied** for a class, then an empty one with no parameters is automatically provided
-Instance ctor: used to initialise its members **when an instance is created**.
-Static ctor: used to **initialize a class when it is first loaded**
+- Instance ctor: used to initialise its members **when an instance is created**.
+- Static ctor: used to **initialize a class when it is first loaded**
 
+### Properties
+- extension of fields but the internal implementation can change without affecting the client.
+- **Types: Read only, Write Only and Read/Write**
+
+### Indexers
+- enables objects to be indexed in the same way as an array
+- declared like a property except that the name of the member is **this**
+- can be **read-write, read-only, and write-only**
+
+### Events
+- enables a class or object to provide notifications
+- declaration includes an event keyword
+- **the type must be a delegate type**
+- **For advanced scenarios where control of the underlying storage of an event is desired, an event declaration can explicitly provide add and remove accessors**
+
+### Operators
 
 
 

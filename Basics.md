@@ -144,6 +144,47 @@ Types - **Static field, Instance field, Read only Fields, Constants**
 - **For advanced scenarios where control of the underlying storage of an event is desired, an event declaration can explicitly provide add and remove accessors**
 
 ### Operators
+- defines the meaning of applying a particular expression operator to instances of a class
+- **Types: unary operators, binary operators, and conversion operators**
+-  **All operators must be declared as public and static**
+
+### Destructor
+- Destructors cannot have parameters, 
+- they cannot have accessibility modifiers, 
+- they cannot be invoked explicitly
+- invoked automatically during garbage collection
+- the timing of destructor invocations is **not deterministic**
+- classes should implement **destructors only when no other solutions are feasible**
+
+### Structs
+-- Value Type
+-- No Heap allocation. allocated in stack or inline in heap
+-- Do not support inheritance and by default inherited from object
+-- are invoked with **new** but it doesn't mean it is allocated in heap
+
+### Arrays
+- Reference type
+- created at runtime with **new** operator
+- new operator specifies the length of the new array instance, **which is fixed for its lifetime**
+- default value is assigned to array element(based on element type)
+- **Type: single dimentional, multi dimentional, jagged array**
+- **array initialziers** are used to initialize them
+
+### Interfaces
+- Can contain Methods, Properties, Events and Indexers
+- No Implementation / **what about 8.0?**
+- supports **multiple inheritance**
+- **An explicit interface member implementation is written using the fully qualified interface member name**
+- **Using Explicit members a class or struct can avoid making the members public**
+- Interfaces can refer to any of its implementation
+
+### Enums
+
+
+
+
+
+
 
 
 

@@ -12,9 +12,9 @@
 - enables application isolation by **acting as a container for application state**
 - acts as container and boundary of the types defined in an applicaiton and the library it uses.
 - Types loaded into one app domeain are distinct from the same type loaded into another domain
--- type instances are not directly shared between domains
--- **every app domain has its own copy of static members**
--- ** static constructor runs one per app domain**
+- type instances are not directly shared between domains
+- **every app domain has its own copy of static members**
+- ** static constructor runs one per app domain**
 
 ### App Termination
 - happens after executing the last statement of entry point.

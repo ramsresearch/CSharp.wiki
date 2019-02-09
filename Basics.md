@@ -106,6 +106,27 @@ Types - **Static field, Instance field, Read only Fields, Constants**
 -- declared with param
 -- must be the last parameter
 
+### Virtual, override and Abstract methods
+- When a **virtual method** is invoked, **the run-time type of the instance determines the actual method implementation to invoke**
+- In a **nonvirtual method** invocation, the **compile-time type of the instance is the determining factor**
+- An abstract method is a **virtual method with no implementation**
+- An abstract method must be overridden in every non-abstract derived class
+
+### Method Overloading and Overload Resolution
+- Method overloading permits **multiple methods in the same class to have the same name** as long as they have unique signatures
+- Compiler uses **overload resolution** to determine the specific method to invoke
+
+### Other Function Members
+- C# supports few function members other than normal functions
+- **Constructors, Destructors, Properties, Indexers, Events and Operators**
+
+### Constructor: Instance and Static Constructor
+- same as class name
+- can be overloaded
+- **ctors are not inherited**
+- **If no instance constructor is supplied** for a class, then an empty one with no parameters is automatically provided
+Instance ctor: used to initialise its members **when an instance is created**.
+Static ctor: used to **initialize a class when it is first loaded**
 
 
 

@@ -59,7 +59,11 @@ Instance members and Static members
 
 ### Type Parameters
 - A class definition may specify a set of type parameters by following the class. The type parameters can be used in the body of the class declarations
-- A class type that is declared to take type parameters is called a generic class type
+- A class type that is declared to take type parameters is called a **generic class type**
+- **Struct, interface and delegate types can also be generic**
+
+### Constructed Type
+- A generic type with type arguments provided, like Pair<int,string>, is called a constructed type
 
 ### Class
 - Omitting a base class specification is the same as deriving from type object
